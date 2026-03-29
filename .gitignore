@@ -1,0 +1,6 @@
+dgkim/
+__pycache__/
+*.csv
+*.pth
+*.pkl
+.DS_Store

@@ -1,0 +1,12 @@
+numpy<2.0
+pandas
+yfinance==0.2.40
+pandas-datareader
+numexpr>=2.8.4
+bottleneck>=1.3.6
+torch
+scikit-learn
+joblib
+ta
+plotly
+streamlit
